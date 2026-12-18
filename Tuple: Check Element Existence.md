@@ -20,3 +20,4 @@ print("8 exists:", 8 in x)
 <img width="1902" height="387" alt="image" src="https://github.com/user-attachments/assets/a26e3914-6dd5-45a3-b54a-15c65fa1805f" />
 
 ## Result
+Thus, the Python program checks if the element 'n' and the element 8 exist within a given tuple.
