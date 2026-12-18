@@ -30,3 +30,4 @@ print("Words without the letter 'e':", l1)
 
 
 ## Result
+Thus, the Python program filters out and returns all elements from a list that do not contain the letter 'e', using regular expressions (regex
