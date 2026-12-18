@@ -27,3 +27,4 @@ else:
 
 
 ## Result
+Thus, the Python program checks whether the string "google" is a palindrome or not, without using built-in palindrome checking functions.
